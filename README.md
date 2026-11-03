@@ -1,3 +1,5 @@
+**ARCHIVED** because I don't have the bandwidth to maintain it.
+
 # xz compression in Go [![GoDoc](https://godoc.org/github.com/jamespfennell/xz?status.png)](https://godoc.org/github.com/jamespfennell/xz)
 
 This is a Go package for compressing and decompressing data in the xz format.
@@ -7,7 +9,6 @@ The package does not require the lzma2 library to be installed, and on
     any system can be used simply with:
     
     go get github.com/jamespfennell/xz@v0.1.2
-
 
 ## Security notice
 
